@@ -1,9 +1,9 @@
-<h2 align="center">👋 Hey, I'm Dinesh!<br> ⚡ Full Stack Developer, Building with Elixir ⚡.</h2>
+<h2 align="center">👋 Hey, I'm Dinesh!<br> ⚡ Backend Engineer, Building with Elixir ⚡</h2>
 
-<div>🚀 Passionate about web development, transitioning from BPO to software development.</div>
-<div>💻 Focused on mastering Elixir and Phoenix to build scalable, robust applications.</div>
-<div>📚 Eager to continuously learn and explore new technologies.</div>
-<div>🤝 Excited to collaborate on innovative, boundary-pushing projects.</div>
+<div>🚀 I build backend APIs with Elixir, Phoenix and PostgreSQL.</div>
+<div>💳 Comfortable with Stripe billing, authentication, OTP and Oban background jobs.</div>
+<div>🧪 I like well-tested code: my last backend had more test code than application code.</div>
+<div>🤝 Open to remote full-time or contract backend roles from January 2027.</div>
 
 ---
 
