@@ -7,6 +7,13 @@
 
 ---
 
+### 🛠️ What I'm Working On
+- **InspectDay** at [Maker Studio](https://github.com/MakerStudio-io): solo backend developer, building the Elixir/Phoenix API for a multi-tenant SaaS for property inspection teams. It serves the web app and native iOS and Android apps, with Stripe billing, Google and Apple sign-in, and Oban background jobs.
+- **[Morpheus](https://github.com/itzmidinesh/morpheus)**: my open-source Elixir library on [Hex](https://hex.pm/packages/morpheus) that converts between camelCase and snake_case in Phoenix projects.
+- **[Chingu](https://www.chingu.io)**: volunteering with a free, volunteer-run community where designers, developers and agile leaders build real products in remote team sprints. I guide Voyage teams, moderate the community and help run Voyages as an admin.
+
+---
+
 <div>
   💬 Want to chat or collaborate? Feel free to reach out on Discord!
   <br>📬 You can find me at:
