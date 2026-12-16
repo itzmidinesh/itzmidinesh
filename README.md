@@ -53,28 +53,4 @@
 [![Arch Linux](https://img.shields.io/badge/arch%20linux-black?style=for-the-badge&logo=archlinux)](https://github.com/itzmidinesh)
 
 ### Holopin Board
-<!--[![An image of @itzmidinesh's Holopin badges, which is a link to view their full Holopin profile](https://holopin.io/api/user/board?user=itzmidinesh)](https://holopin.io/@itzmidinesh)-->
 [![An image of @itzmidinesh's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/itzmidinesh)](https://holopin.io/@itzmidinesh)
-
-<details>
-<p align="center">
-  <a href="https://github.com/itzmidinesh">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itzmidinesh&theme=transparent" />
-  </a>
-  <a href="https://github.com/itzmidinesh">
-    <img src="https://github-readme-streak-stats-lovat-gamma.vercel.app?user=itzmidinesh&theme=transparent&hide_border=true&card_width=338" />
-  </a>
-  <a href="https://github.com/itzmidinesh">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=itzmidinesh&theme=transparent" />
-  </a>
-  <a href="https://github.com/itzmidinesh">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=itzmidinesh&layout=compact&langs_count=10&theme=github_dark&hide_border=true&card_width=699" />
-  </a>
-</p>
-</details>
-
-<p align="center">
-  <a href="https://github.com/itzmidinesh">
-    <img src="https://komarev.com/ghpvc/?username=itzmidinesh&color=blue&style=flat)" />
-  </a>
-</p>
