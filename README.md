@@ -28,25 +28,26 @@
 ### Languages
 [![Elixir](https://img.shields.io/badge/elixir-black?style=for-the-badge&logo=elixir)](https://github.com/itzmidinesh)
 [![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python)](https://github.com/itzmidinesh)
-[![Bash](https://img.shields.io/badge/bash-black?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://github.com/itzmidinesh)<br/>
-[![JavaScript](https://img.shields.io/badge/javascript-black?style=for-the-badge&logo=javascript)](https://github.com/itzmidinesh)
-[![HTML5](https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5)](https://github.com/itzmidinesh)
-[![CSS3](https://img.shields.io/badge/css3-black?style=for-the-badge&logo=css3)](https://github.com/itzmidinesh)
+[![Bash](https://img.shields.io/badge/bash-black?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://github.com/itzmidinesh)
 
-### Technologies & Frameworks
+### Frameworks & Libraries
 [![Phoenix Framework](https://img.shields.io/badge/phoenix%20framework-black?style=for-the-badge&logo=phoenixframework)](https://github.com/itzmidinesh)
-[![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)](https://github.com/itzmidinesh)
-[![Django](https://img.shields.io/badge/django-black?style=for-the-badge&logo=django)](https://github.com/itzmidinesh)
+[![Ecto](https://img.shields.io/badge/ecto-black?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABsAAAAgCAMAAADUt%2FMJAAABlVBMVEUAAAB3v0N2v0N4v0R3v0R4v0N5v0R2v0R2v0J2v0F1v0V4v0Z3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N2v0R3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N2v0J3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0N3v0MkBZnRAAAAhnRSTlMAAAAAAAAAAAAAAAAPNVhqaFc6GQEXb8Xv%2FfPXm0QGRsigJAFh6s00JTPgoQcKrlL3nwIIsfXl2xwy7K1FiPD2Qm2o%2BWTpewzEBZmEdp6CHt8b0mtJI6dBSCmB2c8VVk%2FcfHcg0x%2BpUPxM%2B34DcfqLCdjaDqsxAf50w18NFBrHy8k8lhDjZjUgFUcAAAABb3JOVAHPoneaAAABnklEQVQoz22TZ0PCMBCGewwnDqDIqAKiAoIDUVHECS6cOBnuAYIKDtx79neb0tAG8L6kb54mudy9oSgcQISEIoObUdTU1tUrVWoafUsLkKZBq9OzrN7ANDYZkRaRzGRmhTA0WwQI0NLaxpJhtYFcgjes1bGFYbXzCwHaHWxxODtAzqHOrhLEGkzcQoBuVylje9wc6%2B0TJvo9wsEDg0BJwTuEpd43bLGNjPJibBzQlhP5X%2F0KlHLZRIBXk4jRToymvKiSqHRaXk4jNjOLmS8I5RQlq5jj5TxiGgazBS5rGVQu8nIJseUQzkQJ3OmwssrrNYIF1nO929jE1wkTewYiiERjW%2FiE7R0iF%2F0uwN6%2BUIYD1H3xDodwxAjoOA7k3RNwkhRKrYQqiqhZKJ46xSh5dp7rn1jrtBqnn7m4zLc236Mri%2BmaGz3pXuANQ%2FTWn7VPJ25it2VAz9wVeeK%2BRwPVbrTE%2BPCogmIvmZ%2BOnrMv9CvTn4ISDyYdb%2B8fUfozbIT%2FvOv6%2BgYQnS16PvPjjwRFx5Nv5TdlD5Y8pII3hqf%2BAJWv5hJNGI%2FZAAAAAElFTkSuQmCC)](https://github.com/itzmidinesh)
+[![Oban](https://img.shields.io/badge/oban-black?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAllBMVEUAAABDmqF4tb%2B37PLl%2BPvP7fOoz9Sa2%2BNAj5h2r7Ss5%2Bvd9%2Fv7%2Fv%2B76vKbzNabxMmt1dmw2umRvdGfy%2BNppJySzdm%2F5%2BQnY2ZnmJkWQkc8eHeJt7cucnJWtLdGfXyEw9Izk6osYGsSNTY4j5VRjpEONDZHhogTT1Q5kqM1a3dyys4PQkocWmcjg3MhgG8edmcPUFhSf4UbSdlDAAAAAXRSTlMAQObYZgAAAZlJREFUOMt9Uut6oyAUhCzYiDUEUqrE6HqnXqrp%2B7%2FcHoz7NVa%2Bzq8DMwzDOSD0BHz4Qwj1XpATR5%2Bx4BVAaOjhHX3iZ0ZfVwShkJct74WUCkFWAQloKN42fEBIIJQS1oQsCALvm3%2B3O1QB8EP8gPd8nhCh5BrtQh8CEa35xGJwOH1bvrzbMzTWy4pTG%2BC0TX21LsltMRSUqnT38MM5DHhmLTz%2BN81zvWuMlJwXJVTSr%2FK82ndWSqnqBvov6zbPj3vBRUqhjEaHOGur3DUcqRiLS%2BTXWVZ9uARYMHYuEPBZ654vAySo%2FV0gF0GNnVdAhnOHMCjS1CXoexb6AzrWbZ2mjmdiEKgCGpgD77JI%2B17VBoqPW5Wm%2FfUnf%2B373u8GqHQzflb7YeGec79bRtSYafqs9M9PDIiLpdZmnqZpjp4kV5wAL9t1q7SCqeuKdX2ME8vzJPp%2FYLCCWweALZxYWMFTrmGepxn4YryPXexbXiab3KW5zwXQC261H3915Ta1Hsy48nfTmNHs%2FiDS0WphmqbU7vnqaAR6y%2F4Dg2grRzeA3BIAAAAASUVORK5CYII%3D)](https://github.com/itzmidinesh)
 
+### Databases & Services
+[![PostgreSQL](https://img.shields.io/badge/postgresql-black?style=for-the-badge&logo=postgresql)](https://github.com/itzmidinesh)
+[![Stripe](https://img.shields.io/badge/stripe-black?style=for-the-badge&logo=stripe)](https://github.com/itzmidinesh)
+[![Fly.io](https://img.shields.io/badge/fly.io-black?style=for-the-badge&logo=flydotio)](https://github.com/itzmidinesh)
 
 ### Tools
 [![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)](https://github.com/itzmidinesh)
 [![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/itzmidinesh)
-[![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-black?style=for-the-badge&logo=visual-studio-code)](https://github.com/itzmidinesh)
+[![GitHub Actions](https://img.shields.io/badge/github%20actions-black?style=for-the-badge&logo=githubactions)](https://github.com/itzmidinesh)
+[![Docker](https://img.shields.io/badge/docker-black?style=for-the-badge&logo=docker)](https://github.com/itzmidinesh)
 
 ### OS
-[![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge&logo=Windows)](https://github.com/itzmidinesh)
-[![Linux](https://img.shields.io/badge/linux-black?style=for-the-badge&logo=Linux)](https://github.com/itzmidinesh)
+[![Arch Linux](https://img.shields.io/badge/arch%20linux-black?style=for-the-badge&logo=archlinux)](https://github.com/itzmidinesh)
 
 ### Holopin Board
 <!--[![An image of @itzmidinesh's Holopin badges, which is a link to view their full Holopin profile](https://holopin.io/api/user/board?user=itzmidinesh)](https://holopin.io/@itzmidinesh)-->
